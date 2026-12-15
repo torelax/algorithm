@@ -1,5 +1,5 @@
 /*
- * Ã°ÅİÅÅĞò
+ * å†’æ³¡æ’åº
  */
 #include <iostream>
 #include <vector>
@@ -7,7 +7,7 @@
 const int maxn = 5000;
 int a[maxn];
 
-// ½»»»º¯Êı£¬ÀûÓÃÒì»ò²Ù×÷µÄ¿ÉÄæĞÔ
+// äº¤æ¢å‡½æ•°ï¼Œåˆ©ç”¨å¼‚æˆ–æ“ä½œçš„å¯é€†æ€§
 void swap(int &a, int &b) 
 {
     int t;
@@ -33,11 +33,11 @@ int main(int argc, char *argv[])
         std::cin >> a[i];
     }
 
-    // Ã°ÅİÅÅĞò
+    // å†’æ³¡æ’åº
     for (bool flag = true; flag; ) 
     {
         flag = false;
-        // È¨Öµ´óµÄÔªËØÉÏ¸¡
+        // æƒå€¼å¤§çš„å…ƒç´ ä¸Šæµ®
         for (int i = 0; i < n - 1; ++i) 
         {
             if (a[i] > a[i + 1])
